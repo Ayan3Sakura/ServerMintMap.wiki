@@ -11,7 +11,7 @@ phone，code，apicode
 | 项目 | 值 |
 | ------ | ------ |
 | status | 0 |
-| data | 用户数据User对象 |
+| data | 用户数据User对象（uid，name，imagehead，sex） |
 
 查数据库:有————不添加，传给前台数据data||无————添加纪录。  
 
