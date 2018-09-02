@@ -1,10 +1,10 @@
 Welcome to the ServerMintMap wiki!
 # 用户接口：
-# # 1.验证接口
+## 1.验证接口
 /user/login.do post 开放get，方便调试
-## ## request
+### request
 phone，code
-### ## response
+### response
 success
 {
     "status":0
@@ -15,11 +15,11 @@ fail
     "status":1
     "msg":验证码错误
 }
-## # 2.登录/注册接口
+## 2.登录/注册接口
 /user/login.do post 开放get，方便调试
-### ## request
+### request
 username，phone
-### ## response
+### response
 success
 {
     "status":0
