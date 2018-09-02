@@ -23,8 +23,7 @@ phone，code，apicode
 | status | 1 |
 | msg | 验证码错误 |
 
-传前台status&msg。  
-
+传前台status&msg。
 ## 2.用户信息修改接口
 /user/updateinfo.do post 开放get，方便调试
 ### request
