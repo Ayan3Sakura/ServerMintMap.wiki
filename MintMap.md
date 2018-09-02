@@ -5,11 +5,13 @@ Welcome to the ServerMintMap wiki!
 ### request
 phone，code
 ### response
-success  
-{  
-    "status":0  
-    "msg":验证成功  
-}  
+```json
+`success  `
+`{      `
+`"status"    :0  `
+`"msg":验证成功  `
+`} `
+``` 
 fail  
 {  
     "status":1  
