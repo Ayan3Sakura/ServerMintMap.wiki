@@ -7,13 +7,13 @@ phone，code
 ### response
 success  
 {  
-  "status":0  
-  "msg":验证成功  
+* "status":0
+* "msg":验证成功
 }   
 fail  
 {  
-&nbsp;"status":1  
-&nbsp;&nbsp;"msg":验证码错误  
+* "status":1  
+* "msg":验证码错误  
 }
 ## 2.登录/注册接口
 /user/login.do post 开放get，方便调试
@@ -22,11 +22,11 @@ username，phone
 ### response
 success  
 {  
-    "status":0  
-    "msg":登录成功  
+* "status":0  
+* "msg":登录成功  
 }  
 fail  
 {  
-    "status":1  
-    "msg":用户已存在  
+* "status":1  
+* "msg":用户已存在  
 }
