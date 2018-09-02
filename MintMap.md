@@ -1,9 +1,10 @@
 # Welcome to the ServerMintMap wiki!  
 # 用户接口：
-## 1.验证接口
+## 1.验证登录接口
 /user/validate.do post 开放get，方便调试
 ### request
-phone，code
+phone，code，apicode  
+获取API验证码，获取前台验证码，比较。
 ### response
 1.success
  
@@ -11,6 +12,9 @@ phone，code
 | ------ | ------ |
 | status | 0 |
 | msg | 验证成功 |
+| data | 用户数据 |
+
+查数据库:有——不添加，传给前台数据data||无——添加纪录。  
   
 2.fail    
  
@@ -19,21 +23,25 @@ phone，code
 | status | 1 |
 | msg | 验证码错误 |
 
-## 2.登录/注册接口
-/user/login.do post 开放get，方便调试
+传前台status&msg。  
+
+## 2.用户信息修改接口
+/user/updateinfo.do post 开放get，方便调试
 ### request
-username，phone
+前台传递User对象，接收——修改数据库。
 ### response
 1.success   
  
 | 项目 | 值 |
 | ------ | ------ |
 | status | 0 |
-| msg | 登录成功 |
+| msg | 修改成功 |
  
 2.fail  
  
 | 项目 | 值 |
 | ------ | ------ |
 | status | 1 |
-| msg | 登录失败 |
+| msg | 修改失败 |
+
+服务器可能有问题。
