@@ -12,8 +12,8 @@ success
 }   
 fail  
 {  
-&nbsp; "status":1  
-    "msg":验证码错误  
+&nbsp;"status":1  
+&nbsp;&nbsp;"msg":验证码错误  
 }
 ## 2.登录/注册接口
 /user/login.do post 开放get，方便调试
