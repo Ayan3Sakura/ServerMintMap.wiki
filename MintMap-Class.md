@@ -2,7 +2,7 @@
 ### tb_users
 ![PxhUQP.png](https://s1.ax1x.com/2018/09/02/PxhUQP.png)
 ### tb_travels
-![PxhdL8.png](https://s1.ax1x.com/2018/09/02/PxhdL8.png)
+![](https://imgchr.com/i/PxhbS1)
 ### tb_subtravels
 ![Pxh0eS.png](https://s1.ax1x.com/2018/09/02/Pxh0eS.png)
 ### tb_favour
