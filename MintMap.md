@@ -15,7 +15,7 @@ phone，code，apicode
 | data | 用户数据 |
 
 查数据库:有——不添加，传给前台数据data||无——添加纪录。  
-  
+
 2.fail    
  
 | 项目 | 值 |
