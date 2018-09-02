@@ -12,7 +12,7 @@ success
 }   
 fail  
 {  
-    "status":1  
+&nbsp; "status":1  
     "msg":验证码错误  
 }
 ## 2.登录/注册接口
